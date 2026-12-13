@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 from icalendar import Calendar, Event, Alarm
+from bls_payroll import BLS_PAYROLL_URL, get_payroll_schedule
 from official_schedules import add_official_schedules
 from fed_speeches import add_chair_speeches
 from event_descriptions import event_description
@@ -77,20 +78,38 @@ def main():
             <= today + timedelta(days=400)
         })
         logging.info("%s: %d upcoming/recent dates", name, len(future))
+        bls_starts = {}
+        if name == "Employment Situation" and not any(day >= today for day in future):
+            try:
+                bls_starts = get_payroll_schedule(session, today)
+            except requests.RequestException as exc:
+                logging.warning("BLS Employment Situation schedule unavailable: %s", exc)
+            if bls_starts:
+                future = sorted(set(future) | bls_starts.keys())
+                notice = f"NFP: using {len(bls_starts)} official BLS date(s) because FRED has no upcoming date."
+                logging.warning(notice)
+                if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+                    with open(summary, "a", encoding="utf-8") as out:
+                        out.write(f"\n- {notice}\n")
         if not future:
             raise RuntimeError(f"No upcoming/recent dates for {name}; preserving previous feed")
         for day in future:
-            start = datetime.combine(day, clock, tzinfo=NY)
+            start = bls_starts.get(day) or datetime.combine(day, clock, tzinfo=NY)
             event = Event()
             event.add("uid", f"fred-{release_id}-{day.isoformat()}@economic-calendar")
             event.add("summary", label)
             event.add("dtstart", start)
             event.add("dtend", start + timedelta(minutes=15))
             event.add("dtstamp", now)
-            event.add("description", event_description(name,
-                f"https://fred.stlouisfed.org/releases?rid={release_id}",
-                "התאריך מבוסס על FRED; שעת הפרסום היא השעה המקובלת ולא מתקבלת מ־FRED. יש לאמת שינויים חריגים מול הגוף המפרסם."))
-            event.add("url", f"https://fred.stlouisfed.org/releases?rid={release_id}")
+            if day in bls_starts:
+                event.add("description", event_description(name, BLS_PAYROLL_URL,
+                    "התאריך ושעת הפרסום מבוססים על לוח BLS הרשמי."))
+                event.add("url", BLS_PAYROLL_URL)
+            else:
+                event.add("description", event_description(name,
+                    f"https://fred.stlouisfed.org/releases?rid={release_id}",
+                    "התאריך מבוסס על FRED; שעת הפרסום היא השעה המקובלת ולא מתקבלת מ־FRED. יש לאמת שינויים חריגים מול הגוף המפרסם."))
+                event.add("url", f"https://fred.stlouisfed.org/releases?rid={release_id}")
             alarm = Alarm()
             alarm.add("action", "DISPLAY")
             alarm.add("description", f"{label} in 30 minutes")

@@ -4,6 +4,7 @@ Fail closed: missing or unrecognised schedule entries are omitted, never guessed
 """
 import calendar
 import logging
+import os
 import re
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -26,6 +27,10 @@ VERIFIED_US_PMI = (
     ("S&P Global US Services PMI (Flash)", "2026-11-23"),
     ("S&P Global US Manufacturing PMI (Final)", "2026-12-01"),
     ("S&P Global US Services PMI (Final)", "2026-12-03"),
+    ("S&P Global US Manufacturing PMI (Flash)", "2026-12-16"),
+    ("S&P Global US Services PMI (Flash)", "2026-12-16"),
+    ("S&P Global US Manufacturing PMI (Final)", "2027-01-04"),
+    ("S&P Global US Services PMI (Final)", "2027-01-06"),
 )
 def verified_fallback():
     return [(label, datetime.fromisoformat(day + "T09:45:00").replace(tzinfo=NY).astimezone(timezone.utc))
@@ -112,35 +117,79 @@ def fetch_flash_backup(now):
     return [(f"S&P Global US {sector} PMI (Flash)", moment)
             for sector in ("Manufacturing", "Services")]
 
+COVERAGE_GROUPS = {
+    "Flash": (
+        "S&P Global US Manufacturing PMI (Flash)",
+        "S&P Global US Services PMI (Flash)",
+    ),
+    "Final Manufacturing": ("S&P Global US Manufacturing PMI (Final)",),
+    "Final Services": ("S&P Global US Services PMI (Final)",),
+}
+
+
+def record_coverage(releases, now):
+    limit = now + timedelta(days=35)
+    near = {label: {t for n, t in releases if n == label and now <= t <= limit}
+            for group in COVERAGE_GROUPS.values() for label in group}
+    missing = [group for group, labels in COVERAGE_GROUPS.items()
+               if not set.intersection(*(near[label] for label in labels))]
+    if missing:
+        logging.warning("No upcoming US PMI release within 35 days: %s", ", ".join(missing))
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        try:
+            with open(summary, "a", encoding="utf-8") as out:
+                out.write("## US S&P Global PMI coverage (next 35 days)\n")
+                for group in COVERAGE_GROUPS:
+                    status = "WARNING: no confirmed upcoming release" if group in missing else "OK"
+                    out.write(f"- {group}: {status}\n")
+        except OSError:
+            logging.warning("Could not write PMI coverage to the Actions summary")
+    return missing
+
+
+def release_key(item):
+    label, moment = item
+    return label, moment.astimezone(NY).strftime("%Y-%m")
+
+
+def load_releases(now):
+    releases = []
+    try:
+        response = requests.get(URL, timeout=12, headers={"User-Agent": "PersonalEconomicCalendar/1.0"})
+        response.raise_for_status()
+        releases = parse_releases(response.text)
+        if not 1 <= len(releases) <= 120:
+            raise ValueError("Unrecognised publisher calendar")
+    except (requests.RequestException, ValueError) as exc:
+        logging.warning("S&P Global PMI publisher unavailable: %s", exc)
+        releases = []
+    official_keys = {release_key(item) for item in releases}
+    releases.extend(item for item in verified_fallback() if release_key(item) not in official_keys)
+    # A successful HTTP response can still have only historical dates.
+    # Do not call the secondary source if a complete Flash pair is near.
+    flash_a, flash_b = COVERAGE_GROUPS["Flash"]
+    future = {label: {t for name, t in releases if name == label and now <= t <= now + timedelta(days=35)}
+              for label in (flash_a, flash_b)}
+    if not future[flash_a] & future[flash_b]:
+        try:
+            backup = fetch_flash_backup(now)
+            known = {}
+            for item in releases:
+                known.setdefault(release_key(item), set()).add(item[1])
+            if any(known.get(release_key(item), set()) - {item[1]} for item in backup):
+                logging.warning("Secondary US Flash schedule contradicts verified dates; omitted")
+            else:
+                releases.extend(item for item in backup if release_key(item) not in known)
+        except (requests.RequestException, ValueError) as exc:
+            logging.warning("Secondary US Flash schedule unavailable: %s", exc)
+    return sorted(set(releases), key=lambda item: item[1])
+
+
 def add_spglobal_pmi(cal, now):
     try:
-        try:
-            response = requests.get(URL, timeout=12, headers={"User-Agent": "PersonalEconomicCalendar/1.0"})
-            response.raise_for_status()
-            releases = parse_releases(response.text)
-            if not 1 <= len(releases) <= 120:
-                raise ValueError("Unrecognised publisher calendar")
-        except (requests.RequestException, ValueError) as exc:
-            logging.warning("S&P Global PMI publisher inaccessible (%s); using %d verified dates only", exc, len(VERIFIED_US_PMI))
-            releases = verified_fallback()
-            try:
-                backup = fetch_flash_backup(now)
-                # Only trust the secondary listing when it does not contradict
-                # an already-verified flash release for the same month.
-                for label, moment in backup:
-                    known = [t for name, t in releases
-                             if name == label and t.astimezone(NY).strftime("%Y-%m") == moment.astimezone(NY).strftime("%Y-%m")]
-                    if known and any(t != moment for t in known):
-                        logging.error("PMI backup contradicts verified schedule: %s", label)
-                    elif not known:
-                        releases.append((label, moment))
-                logging.info("S&P Global PMI: checked secondary Flash schedule")
-            except Exception as backup_exc:
-                logging.warning("PMI secondary Flash source unavailable: %s", backup_exc)
-        releases = sorted(set(releases), key=lambda item: item[1])
-        future = [moment for _, moment in releases if moment >= now]
-        if not future or max(future) < now + timedelta(days=30):
-            logging.error("PMI schedule coverage under 30 days: verified dates require refresh")
+        releases = load_releases(now)
+        record_coverage(releases, now)
         count = 0
         for label, moment in releases:
             if not now - timedelta(days=7) <= moment <= now + timedelta(days=400):

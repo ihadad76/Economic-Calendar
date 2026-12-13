@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - calendar_builder.py
+      - bls_payroll.py
+      - test_bls_payroll.py
       - confirmed_earnings.py
       - test_confirmed_earnings.py
       - jobless_claims.py
@@ -15,6 +17,7 @@ on:
       - publisher_schedules.py
       - test_fomc_minutes.py
       - spglobal_pmi.py
+      - test_spglobal_pmi.py
       - market_holidays.py
       - test_market_holidays.py
       - requirements.txt
@@ -37,7 +40,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Validate exchange holidays and alerts
-        run: python -m unittest -v test_market_holidays.py test_confirmed_earnings.py test_fomc_minutes.py
+        run: python -m unittest -v test_market_holidays.py test_confirmed_earnings.py test_fomc_minutes.py test_bls_payroll.py test_spglobal_pmi.py
       - name: Build calendar from FRED
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}

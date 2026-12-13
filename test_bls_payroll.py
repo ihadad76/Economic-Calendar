@@ -1,0 +1,93 @@
+import tempfile
+import unittest
+from contextlib import ExitStack
+from datetime import date, datetime, timezone
+from pathlib import Path
+from unittest.mock import Mock, patch
+
+import requests
+from icalendar import Calendar
+
+import calendar_builder as builder
+from bls_payroll import BLS_PAYROLL_URL, parse_payroll_schedule
+
+HTML = """<h2>Schedule of Releases for the Employment Situation</h2><hr>
+<table class="release-list"><thead><tr><th>Reference Month</th>
+<th>Release Date</th><th>Release Time</th></tr></thead><tbody>
+<tr><td>November 2026</td><td>Dec. 04, 2026</td><td>08:30 AM</td></tr>
+<tr><td>December 2026</td><td>Jan. 08, 2027</td><td>08:30 AM</td></tr>
+<tr><td>January 2027</td><td>Not announced</td><td>08:30 AM</td></tr>
+</tbody></table>"""
+NOW = datetime(2026, 12, 12, 13, tzinfo=timezone.utc)
+START = datetime(2027, 1, 8, 13, 30, tzinfo=timezone.utc)
+
+
+class PayrollTest(unittest.TestCase):
+    def run_builder(self, fred_days, html=HTML, check_flash=False):
+        ids = [10, 46, 50, 54, 53]
+        def fred(session, path, key, **kwargs):
+            if path == "/releases":
+                return {"releases": [
+                    {"name": name, "id": ident}
+                    for name, ident in zip(builder.RELEASES, ids)
+                ]}
+            days = fred_days if kwargs["release_id"] == 50 else ["2026-12-15"]
+            return {"release_dates": [{"date": day} for day in days]}
+
+        with tempfile.TemporaryDirectory() as tmp, ExitStack() as ctx:
+            output, summary = Path(tmp) / "out.ics", Path(tmp) / "summary"
+            ctx.enter_context(patch.dict(builder.os.environ, {
+                "FRED_API_KEY": "fixture", "GITHUB_STEP_SUMMARY": str(summary)}))
+            ctx.enter_context(patch.object(builder, "OUTPUT", output))
+            clock = ctx.enter_context(patch.object(builder, "datetime", wraps=datetime))
+            clock.now.return_value = NOW
+            ctx.enter_context(patch.object(builder, "request_json", side_effect=fred))
+            ctx.enter_context(patch.object(builder.requests, "Session"))
+            client = builder.requests.Session.return_value
+            client.get.return_value = Mock(text=html)
+            for source in ("add_official_schedules", "add_market_holidays",
+                           "add_confirmed_earnings", "add_chair_speeches"):
+                ctx.enter_context(patch.object(builder, source, return_value=0))
+            def add_claims(cal, now):
+                from icalendar import Event
+                event = Event()
+                event.add("summary", "Initial Jobless Claims (fixture)")
+                event.add("uid", "claims-fixture")
+                event.add("dtstart", datetime(2026, 12, 17, 13, 30, tzinfo=timezone.utc))
+                cal.add_component(event)
+                return 1
+            ctx.enter_context(patch.object(builder, "add_jobless_claims", side_effect=add_claims))
+            if check_flash:
+                ctx.enter_context(patch("spglobal_pmi.requests.get", side_effect=requests.HTTPError("403")))
+            else:
+                ctx.enter_context(patch.object(builder, "add_spglobal_pmi", return_value=0))
+            builder.main()
+            events = Calendar.from_ical(output.read_bytes()).walk("VEVENT")
+            self.assertTrue(any(str(e["summary"]).startswith("PPI") for e in events))
+            self.assertTrue(any(str(e["summary"]).startswith("Initial Jobless Claims") for e in events))
+            return events, client.get, summary.read_text() if summary.exists() else ""
+
+    def test_official_fallback_before_empty_guard(self):
+        events, get, summary = self.run_builder(["2026-12-04"])
+        get.assert_called_once_with(BLS_PAYROLL_URL, timeout=18)
+        payroll = [e for e in events if str(e["summary"]) == "NFP + Unemployment"]
+        self.assertEqual(len(payroll), 1)
+        event = payroll[0]
+        self.assertEqual(event["uid"], "fred-50-2027-01-08@economic-calendar")
+        self.assertEqual(event.decoded("dtstart"), START)
+        self.assertEqual(event.walk("VALARM")[0].decoded("trigger").total_seconds(), -1800)
+        self.assertEqual(event["url"], BLS_PAYROLL_URL)
+        self.assertIn("official BLS", summary)
+
+    def test_fred_recovery_does_not_duplicate_or_fetch(self):
+        events, get, _ = self.run_builder(["2026-12-04", "2027-01-08"])
+        get.assert_not_called()
+        self.assertEqual(sum(str(e["summary"]) == "NFP + Unemployment" for e in events), 1)
+
+    def test_missing_sources_still_prevents_publication(self):
+        with self.assertRaisesRegex(RuntimeError, "preserving previous feed"):
+            self.run_builder(["2026-12-04"], "<html>No official release table</html>")
+
+    def test_parser_requires_explicit_valid_date_and_time(self):
+        self.assertEqual(parse_payroll_schedule(HTML, date(2026, 12, 12)), {START.date(): START})
+        self.assertEqual(parse_payroll_schedule(HTML.replace("08:30 AM", "TBD"), date(2026, 12, 12)), {})
