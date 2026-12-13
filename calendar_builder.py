@@ -80,13 +80,10 @@ def main():
         logging.info("%s: %d upcoming/recent dates", name, len(future))
         bls_starts = {}
         if name == "Employment Situation" and not any(day >= today for day in future):
-            try:
-                bls_starts = get_payroll_schedule(session, today)
-            except requests.RequestException as exc:
-                logging.warning("BLS Employment Situation schedule unavailable: %s", exc)
+            bls_starts, source = get_payroll_schedule(session, today)
             if bls_starts:
                 future = sorted(set(future) | bls_starts.keys())
-                notice = f"NFP: using {len(bls_starts)} official BLS date(s) because FRED has no upcoming date."
+                notice = f"NFP: using {len(bls_starts)} official BLS date(s) from {source}; FRED has no upcoming date."
                 logging.warning(notice)
                 if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
                     with open(summary, "a", encoding="utf-8") as out:

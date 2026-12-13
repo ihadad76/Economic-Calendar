@@ -23,7 +23,7 @@ START = datetime(2027, 1, 8, 13, 30, tzinfo=timezone.utc)
 
 
 class PayrollTest(unittest.TestCase):
-    def run_builder(self, fred_days, html=HTML, check_flash=False):
+    def run_builder(self, fred_days, html=HTML, check_flash=False, forbidden=False):
         ids = [10, 46, 50, 54, 53]
         def fred(session, path, key, **kwargs):
             if path == "/releases":
@@ -45,6 +45,8 @@ class PayrollTest(unittest.TestCase):
             ctx.enter_context(patch.object(builder.requests, "Session"))
             client = builder.requests.Session.return_value
             client.get.return_value = Mock(text=html)
+            if forbidden:
+                client.get.return_value.raise_for_status.side_effect = requests.HTTPError("403")
             for source in ("add_official_schedules", "add_market_holidays",
                            "add_confirmed_earnings", "add_chair_speeches"):
                 ctx.enter_context(patch.object(builder, source, return_value=0))
@@ -85,8 +87,18 @@ class PayrollTest(unittest.TestCase):
         self.assertEqual(sum(str(e["summary"]) == "NFP + Unemployment" for e in events), 1)
 
     def test_missing_sources_still_prevents_publication(self):
-        with self.assertRaisesRegex(RuntimeError, "preserving previous feed"):
-            self.run_builder(["2026-12-04"], "<html>No official release table</html>")
+        with patch("bls_payroll.VERIFIED_RELEASES", (date(2026, 12, 4),)):
+            with self.assertRaisesRegex(RuntimeError, "preserving previous feed"):
+                self.run_builder(["2026-12-04"], forbidden=True)
+
+    def test_ci_403_uses_only_verified_bls_snapshot(self):
+        events, _, summary = self.run_builder(["2026-12-04"], forbidden=True)
+        payroll = [e for e in events if str(e["summary"]) == "NFP + Unemployment"]
+        self.assertEqual(len(payroll), 3)
+        january = payroll[0]
+        self.assertEqual(january.decoded("dtstart"), START)
+        self.assertEqual(january.walk("VALARM")[0].decoded("trigger").total_seconds(), -1800)
+        self.assertIn("verified BLS snapshot", summary)
 
     def test_parser_requires_explicit_valid_date_and_time(self):
         self.assertEqual(parse_payroll_schedule(HTML, date(2026, 12, 12)), {START.date(): START})
