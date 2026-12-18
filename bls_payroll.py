@@ -11,9 +11,9 @@ NY = ZoneInfo("America/New_York")
 VERIFIED_RELEASES = (date(2027, 1, 8), date(2027, 2, 5), date(2027, 3, 5))
 
 
-def parse_payroll_schedule(html, today):
+def parse_bls_schedule(html, today, release_name):
     soup = BeautifulSoup(html, "html.parser")
-    heading = soup.find("h2", string="Schedule of Releases for the Employment Situation")
+    heading = soup.find("h2", string=f"Schedule of Releases for the {release_name}")
     table = heading.find_next_sibling("table", class_="release-list") if heading else None
     if table is None or [h.get_text(strip=True) for h in table.select("thead th")] != [
         "Reference Month", "Release Date", "Release Time"
@@ -37,6 +37,10 @@ def parse_payroll_schedule(html, today):
                 return {}
             starts[start.date()] = start
     return starts
+
+
+def parse_payroll_schedule(html, today):
+    return parse_bls_schedule(html, today, "Employment Situation")
 
 
 def get_payroll_schedule(session, today):

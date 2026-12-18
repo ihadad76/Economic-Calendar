@@ -42,6 +42,7 @@ class PayrollTest(unittest.TestCase):
             clock = ctx.enter_context(patch.object(builder, "datetime", wraps=datetime))
             clock.now.return_value = NOW
             ctx.enter_context(patch.object(builder, "request_json", side_effect=fred))
+            ctx.enter_context(patch.object(builder, "publisher_schedules", return_value={}))
             ctx.enter_context(patch.object(builder.requests, "Session"))
             client = builder.requests.Session.return_value
             client.get.return_value = Mock(text=html)
@@ -79,7 +80,7 @@ class PayrollTest(unittest.TestCase):
         self.assertEqual(event.decoded("dtstart"), START)
         self.assertEqual(event.walk("VALARM")[0].decoded("trigger").total_seconds(), -1800)
         self.assertEqual(event["url"], BLS_PAYROLL_URL)
-        self.assertIn("official BLS", summary)
+        self.assertIn("live BLS schedule", summary)
 
     def test_fred_recovery_does_not_duplicate_or_fetch(self):
         events, get, _ = self.run_builder(["2026-12-04", "2027-01-08"])

@@ -23,6 +23,11 @@ ISM_DAYS_2026 = {
     "ISM Manufacturing PMI": [5,2,2,1,1,1,1,3,1,1,2,1],
     "ISM Services PMI": [7,4,4,6,5,3,6,5,3,5,4,3],
 }
+# 2027 dates explicitly published by ISM, including the January 5 exception.
+ISM_DAYS_2027 = {
+    "ISM Manufacturing PMI": [5,1,1,1,3,1,1,2,1,1,1,1],
+    "ISM Services PMI": [7,3,3,5,5,3,6,4,3,5,3,3],
+}
 # End dates of regularly scheduled FOMC meetings, 2026-2027.
 FOMC = [
     (2026,1,28),(2026,3,18),(2026,4,29),(2026,6,17),
@@ -59,8 +64,12 @@ def append_event(calendar, now, day, clock, label, uid, source):
 def add_official_schedules(calendar, now):
     count = 0
     ism_source = "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-    fallback_ism = {label: [date(2026, month, day) for month, day in enumerate(days, 1)]
-                    for label, days in ISM_DAYS_2026.items()}
+    fallback_ism = {
+        label: [date(year, month, day)
+                for year, schedule in ((2026, ISM_DAYS_2026), (2027, ISM_DAYS_2027))
+                for month, day in enumerate(schedule[label], 1)]
+        for label in ISM_DAYS_2026
+    }
     fomc_dates, ism_dates = official_dates([date(*d) for d in FOMC], fallback_ism)
     for label, dates in ism_dates.items():
         for d in dates:

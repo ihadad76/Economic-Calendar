@@ -70,22 +70,38 @@ def parse_ism(html):
         heading = " ".join(rows[0].stripped_strings).lower()
         if "manufacturing" not in heading or "services" not in heading:
             continue
+        year_heading = table.find_previous(re.compile("^h[1-6]$"))
+        year_match = (re.match(r"^(20\d{2})\s+ISM PMI\b.*Release Dates$", year_heading.get_text(" ", strip=True), re.I)
+                      if year_heading else None)
         for row in rows[1:]:
             cells = [cell.get_text(" ", strip=True)
                      for cell in row.find_all(["td", "th"], recursive=False)]
             if len(cells) < 3:
                 continue
-            match = re.fullmatch(r"\s*(" + month_names + r")\s+(20\d{2})\s*", cells[0], re.I)
+            match = re.fullmatch(r"\s*(" + month_names + r")(?:\s+(20\d{2}))?\s*", cells[0], re.I)
             if not match:
                 continue
-            month, year = MONTHS[match.group(1).lower()], int(match.group(2))
+            month = MONTHS[match.group(1).lower()]
+            year_text = match.group(2) or (year_match.group(1) if year_match else None)
+            if year_text is None:
+                continue
             for label, raw in zip(result, cells[1:3]):
                 day = re.match(r"^\s*(\d{1,2})(?!\d)", raw)
-                if day:
-                    try:
-                        result[label].append(date(year, month, int(day.group(1))))
-                    except ValueError:
-                        pass
+                if day is None:
+                    named = re.fullmatch(
+                        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+([A-Za-z]+)\.?\s+(\d{1,2})\s*\**",
+                        raw, re.I)
+                    if named is None or named.group(1).lower() not in {
+                        calendar.month_name[month].lower(), calendar.month_abbr[month].lower()
+                    }:
+                        continue
+                    number = named.group(2)
+                else:
+                    number = day.group(1)
+                try:
+                    result[label].append(date(int(year_text), month, int(number)))
+                except ValueError:
+                    continue
     return result
 
 def official_dates(fallback_fomc, fallback_ism):
@@ -104,23 +120,19 @@ def official_dates(fallback_fomc, fallback_ism):
         logging.warning("FOMC source unavailable; retaining known dates: %s", exc)
     try:
         parsed = parse_ism(get_html(ISM_URL))
-        valid = True
-        for label, dates in parsed.items():
-            by_year = {}
-            for d in dates:
-                by_year.setdefault(d.year, set()).add(d)
-            if not by_year or any(len(items) < 10 or len(items) > 12 for items in by_year.values()):
-                valid = False
-            # A known year must agree with the checked-in official dates.
-            for year, known in ((2026, {d for d in fallback_ism[label] if d.year == 2026}),):
-                if year in by_year and known and not known.issubset(by_year[year]):
-                    valid = False
-        if valid:
-            for label, dates in parsed.items():
-                ism[label] = sorted(set(ism[label]) | set(dates))
-            logging.info("ISM: %d official release dates parsed", sum(map(len, parsed.values())))
-        else:
-            logging.warning("ISM parser incomplete or inconsistent; retaining known dates")
+        years = {d.year for dates in parsed.values() for d in dates}
+        for year in sorted(years):
+            by_label = {label: {d for d in dates if d.year == year} for label, dates in parsed.items()}
+            # Require one date per month for each series. A partial or conflicting
+            # year cannot replace verified dates, nor invalidate a different year.
+            if not all(len(days) == len({d.month for d in days}) == 12 for days in by_label.values()):
+                logging.warning("ISM %d schedule incomplete or inconsistent; retaining known dates", year)
+                continue
+            for label, days in by_label.items():
+                ism[label] = sorted({d for d in ism[label] if d.year != year} | days)
+            logging.info("ISM %d: %d official release dates parsed", year, sum(map(len, by_label.values())))
+        if not years:
+            logging.warning("ISM schedule unrecognised; retaining known dates")
     except Exception as exc:
         logging.warning("ISM source unavailable; retaining known dates: %s", exc)
     return fomc, ism

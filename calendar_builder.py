@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 import requests
 from icalendar import Calendar, Event, Alarm
 from bls_payroll import BLS_PAYROLL_URL, get_payroll_schedule
+from macro_release_schedules import publisher_schedules
 from official_schedules import add_official_schedules
 from fed_speeches import add_chair_speeches
 from event_descriptions import event_description
@@ -64,6 +65,7 @@ def main():
     calendar.add("calscale", "GREGORIAN")
     calendar.add("x-wr-calname", "US Macro Events")
     total = 0
+    published = publisher_schedules(session, today)
     for name, release_id in matches.items():
         label, clock = RELEASES[name]
         data = request_json(
@@ -78,12 +80,15 @@ def main():
             <= today + timedelta(days=400)
         })
         logging.info("%s: %d upcoming/recent dates", name, len(future))
-        bls_starts = {}
+        starts, source_url, source = published.get(name, ({}, "", ""))
         if name == "Employment Situation" and not any(day >= today for day in future):
-            bls_starts, source = get_payroll_schedule(session, today)
-            if bls_starts:
-                future = sorted(set(future) | bls_starts.keys())
-                notice = f"NFP: using {len(bls_starts)} official BLS date(s) from {source}; FRED has no upcoming date."
+            starts, source = get_payroll_schedule(session, today)
+            source_url = BLS_PAYROLL_URL
+        if starts:
+            missing_publisher_days = starts.keys() - set(future)
+            future = sorted(set(future) | starts.keys())
+            if missing_publisher_days:
+                notice = f"{name}: added {len(missing_publisher_days)} missing FRED date(s) from {source}."
                 logging.warning(notice)
                 if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
                     with open(summary, "a", encoding="utf-8") as out:
@@ -91,17 +96,17 @@ def main():
         if not future:
             raise RuntimeError(f"No upcoming/recent dates for {name}; preserving previous feed")
         for day in future:
-            start = bls_starts.get(day) or datetime.combine(day, clock, tzinfo=NY)
+            start = starts.get(day) or datetime.combine(day, clock, tzinfo=NY)
             event = Event()
             event.add("uid", f"fred-{release_id}-{day.isoformat()}@economic-calendar")
             event.add("summary", label)
             event.add("dtstart", start)
             event.add("dtend", start + timedelta(minutes=15))
             event.add("dtstamp", now)
-            if day in bls_starts:
-                event.add("description", event_description(name, BLS_PAYROLL_URL,
-                    "התאריך ושעת הפרסום מבוססים על לוח BLS הרשמי."))
-                event.add("url", BLS_PAYROLL_URL)
+            if day in starts:
+                event.add("description", event_description(name, source_url,
+                    "התאריך ושעת הפרסום מבוססים על לוח הפרסומים הרשמי."))
+                event.add("url", source_url)
             else:
                 event.add("description", event_description(name,
                     f"https://fred.stlouisfed.org/releases?rid={release_id}",
