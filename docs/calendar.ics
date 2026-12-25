@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:CPI (headline + core)
 DTSTART;TZID=America/New_York:20270113T083000
 DTEND;TZID=America/New_York:20270113T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-10-2027-01-13@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nמדד המח
  ירים לצרכן (CPI) מודד את השינוי במחירי מוצר
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:PPI (headline + core)
 DTSTART;TZID=America/New_York:20270114T083000
 DTEND;TZID=America/New_York:20270114T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-46-2027-01-14@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nמדד המחירי
  ם ליצרן (PPI) מודד שינויים במחירים שמקבלים 
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:NFP + Unemployment
 DTSTART;TZID=America/New_York:20270108T083000
 DTEND;TZID=America/New_York:20270108T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-50-2027-01-08@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nדוח התע
  סוקה כולל את השינוי במספר המשרות מחוץ למ
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:NFP + Unemployment
 DTSTART;TZID=America/New_York:20270205T083000
 DTEND;TZID=America/New_York:20270205T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-50-2027-02-05@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nדוח התע
  סוקה כולל את השינוי במספר המשרות מחוץ למ
@@ -102,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:NFP + Unemployment
 DTSTART;TZID=America/New_York:20270305T083000
 DTEND;TZID=America/New_York:20270305T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-50-2027-03-05@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nדוח התע
  סוקה כולל את השינוי במספר המשרות מחוץ למ
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2026-12-23@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-01-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -173,7 +173,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-02-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -196,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270331T083000
 DTEND;TZID=America/New_York:20270331T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-03-31@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -219,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-04-29@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -242,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-05-27@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -265,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270625T083000
 DTEND;TZID=America/New_York:20270625T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-06-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -288,7 +288,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-07-29@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -311,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270825T083000
 DTEND;TZID=America/New_York:20270825T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-08-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -334,7 +334,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-09-30@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -357,7 +357,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-10-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -380,7 +380,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-11-24@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -403,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:GDP
 DTSTART;TZID=America/New_York:20271222T083000
 DTEND;TZID=America/New_York:20271222T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-53-2027-12-22@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהתוצר המקו
  מי הגולמי (GDP) מודד את היקף הפעילות הכלכלי
@@ -426,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2026-12-23@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -451,7 +451,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-01-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -475,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-02-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -499,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270331T083000
 DTEND;TZID=America/New_York:20270331T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-03-31@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -523,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-04-29@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -547,7 +547,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-05-27@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -571,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270625T083000
 DTEND;TZID=America/New_York:20270625T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-06-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -595,7 +595,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-07-29@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -619,7 +619,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270825T083000
 DTEND;TZID=America/New_York:20270825T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-08-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -643,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-09-30@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -667,7 +667,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-10-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -691,7 +691,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-11-24@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -715,7 +715,7 @@ BEGIN:VEVENT
 SUMMARY:PCE + Core PCE
 DTSTART;TZID=America/New_York:20271222T083000
 DTEND;TZID=America/New_York:20271222T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fred-54-2027-12-22@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד PCE מודד א
  ת השינוי במחירי הצריכה הפרטית בארה״ב. Core 
@@ -739,7 +739,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-01-05@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -766,7 +766,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270201T100000
 DTEND;TZID=America/New_York:20270201T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-02-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -793,7 +793,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270301T100000
 DTEND;TZID=America/New_York:20270301T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-03-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -820,7 +820,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-04-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -847,7 +847,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270503T100000
 DTEND;TZID=America/New_York:20270503T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-05-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -874,7 +874,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270601T100000
 DTEND;TZID=America/New_York:20270601T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-06-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -901,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270701T100000
 DTEND;TZID=America/New_York:20270701T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-07-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -928,7 +928,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270802T100000
 DTEND;TZID=America/New_York:20270802T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-08-02@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -955,7 +955,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20270901T100000
 DTEND;TZID=America/New_York:20270901T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-09-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -982,7 +982,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20271001T100000
 DTEND;TZID=America/New_York:20271001T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-10-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -1009,7 +1009,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20271101T100000
 DTEND;TZID=America/New_York:20271101T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-11-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -1036,7 +1036,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Manufacturing PMI
 DTSTART;TZID=America/New_York:20271201T100000
 DTEND;TZID=America/New_York:20271201T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-manufacturing-pmi-2027-12-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בתעשייה (ISM Manufacturing PMI) משקף את מצב הפעי
@@ -1063,7 +1063,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-01-07@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1090,7 +1090,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270203T100000
 DTEND;TZID=America/New_York:20270203T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-02-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1117,7 +1117,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270303T100000
 DTEND;TZID=America/New_York:20270303T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-03-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1144,7 +1144,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270405T100000
 DTEND;TZID=America/New_York:20270405T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-04-05@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1171,7 +1171,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270505T100000
 DTEND;TZID=America/New_York:20270505T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-05-05@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1198,7 +1198,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270603T100000
 DTEND;TZID=America/New_York:20270603T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-06-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1225,7 +1225,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270706T100000
 DTEND;TZID=America/New_York:20270706T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-07-06@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1252,7 +1252,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270804T100000
 DTEND;TZID=America/New_York:20270804T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-08-04@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1279,7 +1279,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20270903T100000
 DTEND;TZID=America/New_York:20270903T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-09-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1306,7 +1306,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20271005T100000
 DTEND;TZID=America/New_York:20271005T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-10-05@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1333,7 +1333,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20271103T100000
 DTEND;TZID=America/New_York:20271103T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-11-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1360,7 +1360,7 @@ BEGIN:VEVENT
 SUMMARY:ISM Services PMI
 DTSTART;TZID=America/New_York:20271203T100000
 DTEND;TZID=America/New_York:20271203T101500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:ism-ism-services-pmi-2027-12-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nמדד מנהלי הר
  כש בשירותים (ISM Services PMI) משקף את מצב הפעילו
@@ -1387,7 +1387,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision
 DTSTART;TZID=America/New_York:20270127T140000
 DTEND;TZID=America/New_York:20270127T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-decision-2027-01-27@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nועדת הש
  וק הפתוח של הפד (FOMC) מפרסמת את החלטתה על ה
@@ -1412,7 +1412,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Chair Press Conference
 DTSTART;TZID=America/New_York:20270127T143000
 DTEND;TZID=America/New_York:20270127T144500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-press-2027-01-27@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nבמסיבת 
  העיתונאים יו״ר הפד מסביר את החלטת הריבית
@@ -1437,7 +1437,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision
 DTSTART;TZID=America/New_York:20270317T140000
 DTEND;TZID=America/New_York:20270317T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-decision-2027-03-17@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nועדת הש
  וק הפתוח של הפד (FOMC) מפרסמת את החלטתה על ה
@@ -1462,7 +1462,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Chair Press Conference
 DTSTART;TZID=America/New_York:20270317T143000
 DTEND;TZID=America/New_York:20270317T144500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-press-2027-03-17@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nבמסיבת 
  העיתונאים יו״ר הפד מסביר את החלטת הריבית
@@ -1487,7 +1487,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision
 DTSTART;TZID=America/New_York:20270428T140000
 DTEND;TZID=America/New_York:20270428T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-decision-2027-04-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nועדת הש
  וק הפתוח של הפד (FOMC) מפרסמת את החלטתה על ה
@@ -1512,7 +1512,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Chair Press Conference
 DTSTART;TZID=America/New_York:20270428T143000
 DTEND;TZID=America/New_York:20270428T144500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-press-2027-04-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nבמסיבת 
  העיתונאים יו״ר הפד מסביר את החלטת הריבית
@@ -1537,7 +1537,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision
 DTSTART;TZID=America/New_York:20270609T140000
 DTEND;TZID=America/New_York:20270609T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-decision-2027-06-09@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nועדת הש
  וק הפתוח של הפד (FOMC) מפרסמת את החלטתה על ה
@@ -1562,7 +1562,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Chair Press Conference
 DTSTART;TZID=America/New_York:20270609T143000
 DTEND;TZID=America/New_York:20270609T144500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-press-2027-06-09@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nבמסיבת 
  העיתונאים יו״ר הפד מסביר את החלטת הריבית
@@ -1587,7 +1587,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision
 DTSTART;TZID=America/New_York:20270728T140000
 DTEND;TZID=America/New_York:20270728T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-decision-2027-07-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nועדת הש
  וק הפתוח של הפד (FOMC) מפרסמת את החלטתה על ה
@@ -1612,7 +1612,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Chair Press Conference
 DTSTART;TZID=America/New_York:20270728T143000
 DTEND;TZID=America/New_York:20270728T144500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-press-2027-07-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nבמסיבת 
  העיתונאים יו״ר הפד מסביר את החלטת הריבית
@@ -1637,7 +1637,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision
 DTSTART;TZID=America/New_York:20270915T140000
 DTEND;TZID=America/New_York:20270915T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-decision-2027-09-15@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nועדת הש
  וק הפתוח של הפד (FOMC) מפרסמת את החלטתה על ה
@@ -1662,7 +1662,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Chair Press Conference
 DTSTART;TZID=America/New_York:20270915T143000
 DTEND;TZID=America/New_York:20270915T144500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-press-2027-09-15@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nבמסיבת 
  העיתונאים יו״ר הפד מסביר את החלטת הריבית
@@ -1687,7 +1687,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision
 DTSTART;TZID=America/New_York:20271117T140000
 DTEND;TZID=America/New_York:20271117T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-decision-2027-11-17@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nועדת הש
  וק הפתוח של הפד (FOMC) מפרסמת את החלטתה על ה
@@ -1712,7 +1712,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Chair Press Conference
 DTSTART;TZID=America/New_York:20271117T143000
 DTEND;TZID=America/New_York:20271117T144500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-press-2027-11-17@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה מאוד\n\nבמסיבת 
  העיתונאים יו״ר הפד מסביר את החלטת הריבית
@@ -1737,7 +1737,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Meeting Minutes
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:fomc-minutes-2026-12-30@economic-calendar
 DESCRIPTION:חשיבות למסחר: גבוהה\n\nחשוב: זהו פרס
  ום הפרוטוקול של ישיבת ה־FOMC הקודמת\, ולא ה
@@ -1766,7 +1766,7 @@ BEGIN:VEVENT
 SUMMARY:S&P Global US Manufacturing PMI (Final)
 DTSTART;TZID=America/New_York:20270104T094500
 DTEND;TZID=America/New_York:20270104T100000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:spglobal-s-p-global-us-manufacturing-pmi-final-20270104T1445Z@economic
  -calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהקריאה הסו
@@ -1789,7 +1789,7 @@ BEGIN:VEVENT
 SUMMARY:S&P Global US Services PMI (Final)
 DTSTART;TZID=America/New_York:20270106T094500
 DTEND;TZID=America/New_York:20270106T100000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:spglobal-s-p-global-us-services-pmi-final-20270106T1445Z@economic-cale
  ndar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nהקריאה הסו
@@ -1812,7 +1812,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20261217T083000
 DTEND;TZID=America/New_York:20261217T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2026-12-17@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -1837,7 +1837,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20261224T083000
 DTEND;TZID=America/New_York:20261224T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2026-12-24@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -1862,7 +1862,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20261231T083000
 DTEND;TZID=America/New_York:20261231T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2026-12-31@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -1887,7 +1887,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270107T083000
 DTEND;TZID=America/New_York:20270107T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-01-07@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -1912,7 +1912,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270114T083000
 DTEND;TZID=America/New_York:20270114T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-01-14@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -1937,7 +1937,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270121T083000
 DTEND;TZID=America/New_York:20270121T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-01-21@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -1962,7 +1962,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-01-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -1987,7 +1987,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270204T083000
 DTEND;TZID=America/New_York:20270204T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-02-04@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2012,7 +2012,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270211T083000
 DTEND;TZID=America/New_York:20270211T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-02-11@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2037,7 +2037,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270218T083000
 DTEND;TZID=America/New_York:20270218T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-02-18@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2062,7 +2062,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-02-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2087,7 +2087,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270304T083000
 DTEND;TZID=America/New_York:20270304T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-03-04@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2112,7 +2112,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270311T083000
 DTEND;TZID=America/New_York:20270311T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-03-11@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2137,7 +2137,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270318T083000
 DTEND;TZID=America/New_York:20270318T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-03-18@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2162,7 +2162,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270325T083000
 DTEND;TZID=America/New_York:20270325T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-03-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2187,7 +2187,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270401T083000
 DTEND;TZID=America/New_York:20270401T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-04-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2212,7 +2212,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270408T083000
 DTEND;TZID=America/New_York:20270408T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-04-08@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2237,7 +2237,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270415T083000
 DTEND;TZID=America/New_York:20270415T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-04-15@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2262,7 +2262,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270422T083000
 DTEND;TZID=America/New_York:20270422T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-04-22@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2287,7 +2287,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-04-29@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2312,7 +2312,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270506T083000
 DTEND;TZID=America/New_York:20270506T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-05-06@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2337,7 +2337,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270513T083000
 DTEND;TZID=America/New_York:20270513T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-05-13@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2362,7 +2362,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270520T083000
 DTEND;TZID=America/New_York:20270520T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-05-20@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2387,7 +2387,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-05-27@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2412,7 +2412,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270603T083000
 DTEND;TZID=America/New_York:20270603T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-06-03@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2437,7 +2437,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270610T083000
 DTEND;TZID=America/New_York:20270610T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-06-10@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2462,7 +2462,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270617T083000
 DTEND;TZID=America/New_York:20270617T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-06-17@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2487,7 +2487,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270624T083000
 DTEND;TZID=America/New_York:20270624T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-06-24@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2512,7 +2512,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270701T083000
 DTEND;TZID=America/New_York:20270701T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-07-01@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2537,7 +2537,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270708T083000
 DTEND;TZID=America/New_York:20270708T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-07-08@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2562,7 +2562,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270715T083000
 DTEND;TZID=America/New_York:20270715T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-07-15@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2587,7 +2587,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270722T083000
 DTEND;TZID=America/New_York:20270722T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-07-22@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2612,7 +2612,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-07-29@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2637,7 +2637,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270805T083000
 DTEND;TZID=America/New_York:20270805T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-08-05@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2662,7 +2662,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270812T083000
 DTEND;TZID=America/New_York:20270812T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-08-12@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2687,7 +2687,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270819T083000
 DTEND;TZID=America/New_York:20270819T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-08-19@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2712,7 +2712,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270826T083000
 DTEND;TZID=America/New_York:20270826T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-08-26@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2737,7 +2737,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270902T083000
 DTEND;TZID=America/New_York:20270902T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-09-02@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2762,7 +2762,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270909T083000
 DTEND;TZID=America/New_York:20270909T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-09-09@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2787,7 +2787,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270916T083000
 DTEND;TZID=America/New_York:20270916T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-09-16@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2812,7 +2812,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270923T083000
 DTEND;TZID=America/New_York:20270923T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-09-23@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2837,7 +2837,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-09-30@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2862,7 +2862,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271007T083000
 DTEND;TZID=America/New_York:20271007T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-10-07@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2887,7 +2887,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271014T083000
 DTEND;TZID=America/New_York:20271014T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-10-14@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2912,7 +2912,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271021T083000
 DTEND;TZID=America/New_York:20271021T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-10-21@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2937,7 +2937,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-10-28@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2962,7 +2962,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271104T083000
 DTEND;TZID=America/New_York:20271104T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-11-04@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -2987,7 +2987,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271110T083000
 DTEND;TZID=America/New_York:20271110T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-11-11@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3012,7 +3012,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271118T083000
 DTEND;TZID=America/New_York:20271118T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-11-18@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3037,7 +3037,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-11-25@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3062,7 +3062,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271202T083000
 DTEND;TZID=America/New_York:20271202T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-12-02@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3087,7 +3087,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271209T083000
 DTEND;TZID=America/New_York:20271209T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-12-09@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3112,7 +3112,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271216T083000
 DTEND;TZID=America/New_York:20271216T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-12-16@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3137,7 +3137,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271223T083000
 DTEND;TZID=America/New_York:20271223T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-12-23@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3162,7 +3162,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20271230T083000
 DTEND;TZID=America/New_York:20271230T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2027-12-30@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3187,7 +3187,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20280106T083000
 DTEND;TZID=America/New_York:20280106T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2028-01-06@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3212,7 +3212,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20280113T083000
 DTEND;TZID=America/New_York:20280113T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2028-01-13@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3237,7 +3237,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20280120T083000
 DTEND;TZID=America/New_York:20280120T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2028-01-20@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3262,7 +3262,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Jobless Claims (Initial + Continuing)
 DTSTART;TZID=America/New_York:20280127T083000
 DTEND;TZID=America/New_York:20280127T084500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:dol-weekly-claims-2028-01-27@economic-calendar
 DESCRIPTION:חשיבות למסחר: בינונית\n\nדוח שבועי 
  של משרד העבודה האמריקאי. Initial Claims מודד בק
@@ -3287,7 +3287,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2026-12-25@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3303,7 +3303,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-01-01@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3319,7 +3319,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270118T093000
 DTEND;TZID=America/New_York:20270118T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-01-18@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3335,7 +3335,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270215T093000
 DTEND;TZID=America/New_York:20270215T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-02-15@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3351,7 +3351,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270326T093000
 DTEND;TZID=America/New_York:20270326T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-03-26@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3367,7 +3367,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270531T093000
 DTEND;TZID=America/New_York:20270531T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-05-31@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3383,7 +3383,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270618T093000
 DTEND;TZID=America/New_York:20270618T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-06-18@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3399,7 +3399,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270705T093000
 DTEND;TZID=America/New_York:20270705T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-07-05@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3415,7 +3415,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20270906T093000
 DTEND;TZID=America/New_York:20270906T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-09-06@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3431,7 +3431,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20271125T093000
 DTEND;TZID=America/New_York:20271125T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-11-25@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3447,7 +3447,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20271224T093000
 DTEND;TZID=America/New_York:20271224T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2027-12-24@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3463,7 +3463,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq CLOSED
 DTSTART;TZID=America/New_York:20280117T093000
 DTEND;TZID=America/New_York:20280117T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-closed-2028-01-17@economic-calendar
 DESCRIPTION:המסחר הרגיל במניות בארה״ב סגור הי
  ום. התראה יום מראש. שעות ניו יורק.\\nOfficial sou
@@ -3479,7 +3479,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq EARLY CLOSE — 13:00 ET
 DTSTART;TZID=America/New_York:20261224T130000
 DTEND;TZID=America/New_York:20261224T131500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-early-2026-12-24@economic-calendar
 DESCRIPTION:סגירה מוקדמת של מסחר מניות ב־13:00 ש
  עון ניו יורק (אופציות מסוימות ב־13:15). התרא
@@ -3496,7 +3496,7 @@ BEGIN:VEVENT
 SUMMARY:NYSE / Nasdaq EARLY CLOSE — 13:00 ET
 DTSTART;TZID=America/New_York:20271126T130000
 DTEND;TZID=America/New_York:20271126T131500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:equity-early-2027-11-26@economic-calendar
 DESCRIPTION:סגירה מוקדמת של מסחר מניות ב־13:00 ש
  עון ניו יורק (אופציות מסוימות ב־13:15). התרא
@@ -3513,7 +3513,7 @@ BEGIN:VEVENT
 SUMMARY:CME Globex HOLIDAY HOURS — Christmas
 DTSTART;TZID=America/New_York:20261224T090000
 DTEND;TZID=America/New_York:20261224T091500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:cme-special-2026-12-24@economic-calendar
 DESCRIPTION:לוח שעות מיוחד לחג. NQ/ES/GC עשויים לפ
  עול בשעות שונות. זה אינו אישור לסגירה מלא
@@ -3531,7 +3531,7 @@ BEGIN:VEVENT
 SUMMARY:CME Globex HOLIDAY HOURS — Christmas
 DTSTART;TZID=America/New_York:20261225T090000
 DTEND;TZID=America/New_York:20261225T091500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:cme-special-2026-12-25@economic-calendar
 DESCRIPTION:לוח שעות מיוחד לחג. NQ/ES/GC עשויים לפ
  עול בשעות שונות. זה אינו אישור לסגירה מלא
@@ -3549,7 +3549,7 @@ BEGIN:VEVENT
 SUMMARY:CME Globex HOLIDAY HOURS — New Year's
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T091500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:cme-special-2026-12-31@economic-calendar
 DESCRIPTION:לוח שעות מיוחד לחג. NQ/ES/GC עשויים לפ
  עול בשעות שונות. זה אינו אישור לסגירה מלא
@@ -3567,7 +3567,7 @@ BEGIN:VEVENT
 SUMMARY:CME Globex HOLIDAY HOURS — New Year's
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T091500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:cme-special-2027-01-01@economic-calendar
 DESCRIPTION:לוח שעות מיוחד לחג. NQ/ES/GC עשויים לפ
  עול בשעות שונות. זה אינו אישור לסגירה מלא
@@ -3585,7 +3585,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Christmas
 DTSTART;TZID=America/New_York:20261225T093000
 DTEND;TZID=America/New_York:20261225T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2026-12-25@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3605,7 +3605,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — New Year's Day
 DTSTART;TZID=America/New_York:20270101T093000
 DTEND;TZID=America/New_York:20270101T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-01-01@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3625,7 +3625,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Martin Luther King Jr. Day
 DTSTART;TZID=America/New_York:20270118T093000
 DTEND;TZID=America/New_York:20270118T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-01-18@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3646,7 +3646,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Presidents Day
 DTSTART;TZID=America/New_York:20270215T093000
 DTEND;TZID=America/New_York:20270215T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-02-15@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3666,7 +3666,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Good Friday
 DTSTART;TZID=America/New_York:20270326T093000
 DTEND;TZID=America/New_York:20270326T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-03-26@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3686,7 +3686,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Memorial Day
 DTSTART;TZID=America/New_York:20270531T093000
 DTEND;TZID=America/New_York:20270531T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-05-31@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3706,7 +3706,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Juneteenth (observed)
 DTSTART;TZID=America/New_York:20270618T093000
 DTEND;TZID=America/New_York:20270618T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-06-18@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3727,7 +3727,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Independence Day (observed)
 DTSTART;TZID=America/New_York:20270705T093000
 DTEND;TZID=America/New_York:20270705T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-07-05@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3748,7 +3748,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Labor Day
 DTSTART;TZID=America/New_York:20270906T093000
 DTEND;TZID=America/New_York:20270906T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-09-06@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3768,7 +3768,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Columbus Day
 DTSTART;TZID=America/New_York:20271011T093000
 DTEND;TZID=America/New_York:20271011T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-10-11@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. חשוב: NYSE ו־Nasdaq פתוחות למס
@@ -3789,7 +3789,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Veterans Day
 DTSTART;TZID=America/New_York:20271111T093000
 DTEND;TZID=America/New_York:20271111T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-11-11@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. חשוב: NYSE ו־Nasdaq פתוחות למס
@@ -3810,7 +3810,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Thanksgiving
 DTSTART;TZID=America/New_York:20271125T093000
 DTEND;TZID=America/New_York:20271125T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-11-25@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3830,7 +3830,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market CLOSED (SIFMA) — Christmas (observed)
 DTSTART;TZID=America/New_York:20271224T093000
 DTEND;TZID=America/New_York:20271224T160000
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-closed-2027-12-24@economic-calendar
 DESCRIPTION:סגירת שוק האג״ח האמריקאי (שוק מזומ
  ן) לפי המלצת SIFMA. גם בורסות המניות NYSE ו־Nasda
@@ -3851,7 +3851,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — Christmas Eve
 DTSTART;TZID=America/New_York:20261224T140000
 DTEND;TZID=America/New_York:20261224T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2026-12-24@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
@@ -3870,7 +3870,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — New Year's Eve
 DTSTART;TZID=America/New_York:20261231T140000
 DTEND;TZID=America/New_York:20261231T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2026-12-31@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
@@ -3890,7 +3890,7 @@ SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — Before Good Fr
  iday
 DTSTART;TZID=America/New_York:20270325T140000
 DTEND;TZID=America/New_York:20270325T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2027-03-25@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
@@ -3910,7 +3910,7 @@ SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — Before Memoria
  l Day
 DTSTART;TZID=America/New_York:20270528T140000
 DTEND;TZID=America/New_York:20270528T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2027-05-28@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
@@ -3930,7 +3930,7 @@ SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — Before Indepen
  dence Day
 DTSTART;TZID=America/New_York:20270702T140000
 DTEND;TZID=America/New_York:20270702T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2027-07-02@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
@@ -3950,7 +3950,7 @@ SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — Day after Than
  ksgiving
 DTSTART;TZID=America/New_York:20271126T140000
 DTEND;TZID=America/New_York:20271126T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2027-11-26@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
@@ -3970,7 +3970,7 @@ SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — Christmas Eve
  (observed)
 DTSTART;TZID=America/New_York:20271223T140000
 DTEND;TZID=America/New_York:20271223T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2027-12-23@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
@@ -3989,7 +3989,7 @@ BEGIN:VEVENT
 SUMMARY:US Bond Market EARLY CLOSE (SIFMA) — 14:00 ET — New Year's Eve
 DTSTART;TZID=America/New_York:20271231T140000
 DTEND;TZID=America/New_York:20271231T141500
-DTSTAMP:20261224T193044Z
+DTSTAMP:20261225T011839Z
 UID:sifma-bond-early-2027-12-31@economic-calendar
 DESCRIPTION:SIFMA ממליצה על סיום מוקדם של המסחר ב
  שוק האג״ח המזומן. אין להסיק מכך את שעות ה
