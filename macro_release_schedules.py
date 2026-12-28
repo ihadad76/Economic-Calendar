@@ -3,11 +3,18 @@ from datetime import date, datetime, time, timedelta
 
 import requests
 
-from bls_payroll import NY, parse_bls_schedule
+from bls_payroll import NY, get_bls_schedule
 
 BLS_URLS = {
     "Consumer Price Index": "https://www.bls.gov/schedule/news_release/cpi.htm",
     "Producer Price Index": "https://www.bls.gov/schedule/news_release/ppi.htm",
+}
+# Exact dates verified on each BLS release table on 2026-12-27.
+BLS_SNAPSHOTS = {
+    "Consumer Price Index": tuple(date(2027, m, d) for m, d in enumerate(
+        (13, 11, 10, 13, 12, 10, 14, 11, 14, 14, 10, 10), 1)),
+    "Producer Price Index": tuple(date(2027, m, d) for m, d in enumerate(
+        (14, 12, 12, 14, 13, 11, 15, 10, 10, 15, 12, 15), 1)),
 }
 BEA_URL = "https://apps.bea.gov/API/signup/release_dates.json"
 BEA_NAMES = ("Gross Domestic Product", "Personal Income and Outlays")
@@ -45,14 +52,8 @@ def publisher_schedules(session, today):
     """Map name to (time by NY date, publisher URL, source label)."""
     result = {}
     for name, url in BLS_URLS.items():
-        starts = {}
-        try:
-            response = session.get(url, timeout=15)
-            response.raise_for_status()
-            starts = parse_bls_schedule(response.text, today, name)
-        except requests.RequestException:
-            pass
-        result[name] = (starts, url)
+        starts, source = get_bls_schedule(session, today, name, url, BLS_SNAPSHOTS[name])
+        result[name] = (starts, url, source)
     data = {}
     try:
         response = session.get(BEA_URL, timeout=15)
@@ -61,10 +62,9 @@ def publisher_schedules(session, today):
     except (requests.RequestException, ValueError):
         pass
     for name in BEA_NAMES:
-        result[name] = (parse_bea_schedule(data, name, today), BEA_URL)
-    for name, (starts, url) in result.items():
-        source = "live publisher schedule"
-        if not starts:
+        result[name] = (parse_bea_schedule(data, name, today), BEA_URL, "live publisher schedule")
+    for name, (starts, url, source) in result.items():
+        if name in BEA_NAMES and not starts:
             day = date(2027, 1, JANUARY_DAYS[name])
             if today <= day <= today + timedelta(days=400):
                 starts = {day: datetime.combine(day, time(8, 30), tzinfo=NY)}

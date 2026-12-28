@@ -34,13 +34,15 @@ class MacroSchedulesTest(unittest.TestCase):
         for name, day in zip((*BLS_URLS, *BEA_NAMES), (13, 14, 28, 28)):
             starts, _, source = parsed[name]
             self.assertEqual(starts[date(2027, 1, day)].astimezone(timezone.utc).hour, 13)
-            self.assertEqual(source, "live publisher schedule")
+            self.assertEqual(source, "live publisher schedule" if name in BEA_NAMES else "live BLS schedule + verified snapshot (2026-12-27)")
 
     def test_blocked_and_stale_sources(self):
         blocked = Mock(headers={})
         blocked.get.side_effect = requests.HTTPError("403")
         self.assertTrue(all(starts for starts, _, _ in publisher_schedules(blocked, TODAY).values()))
-        self.assertTrue(all(not starts for starts, _, _ in publisher_schedules(blocked, date(2027, 1, 29)).values()))
+        after = publisher_schedules(blocked, date(2027, 1, 29))
+        self.assertTrue(all(len(after[name][0]) == 11 for name in BLS_URLS))
+        self.assertTrue(all(not after[name][0] for name in BEA_NAMES))
 
     def test_bea_dst_and_invalid_time(self):
         name = BEA_NAMES[0]
@@ -68,6 +70,11 @@ class MacroSchedulesTest(unittest.TestCase):
             events = Calendar.from_ical(builder.OUTPUT.read_bytes()).walk("VEVENT")
         uids = [str(event["UID"]) for event in events]
         self.assertEqual(len(uids), len(set(uids)))
+        for id_, feb_day in ((10, 11), (46, 12)):
+            uid = f"fred-{id_}-2027-02-{feb_day:02d}@economic-calendar"
+            event = events[uids.index(uid)]
+            self.assertEqual(event.decoded("DTSTART").astimezone(timezone.utc).strftime("%H:%M"), "13:30")
+            self.assertEqual(event.walk("VALARM")[0].decoded("TRIGGER"), timedelta(minutes=-30))
         for id_, day in ((10, 13), (46, 14), (50, 8), (53, 28), (54, 28)):
             uid = f"fred-{id_}-2027-01-{day:02d}@economic-calendar"
             event = events[uids.index(uid)]

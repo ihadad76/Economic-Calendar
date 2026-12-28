@@ -11,8 +11,8 @@ from zoneinfo import ZoneInfo
 
 import requests
 from icalendar import Calendar, Event, Alarm
-from bls_payroll import BLS_PAYROLL_URL, get_payroll_schedule
-from macro_release_schedules import publisher_schedules
+from bls_payroll import BLS_PAYROLL_URL, VERIFIED_RELEASES, get_payroll_schedule, report_schedule_warning
+from macro_release_schedules import BLS_SNAPSHOTS, publisher_schedules
 from official_schedules import add_official_schedules
 from fed_speeches import add_chair_speeches
 from event_descriptions import event_description
@@ -81,10 +81,20 @@ def main():
         })
         logging.info("%s: %d upcoming/recent dates", name, len(future))
         starts, source_url, source = published.get(name, ({}, "", ""))
-        if name == "Employment Situation" and not any(day >= today for day in future):
+        if name == "Employment Situation":
             starts, source = get_payroll_schedule(session, today)
             source_url = BLS_PAYROLL_URL
         if starts:
+            if name in ("Consumer Price Index", "Producer Price Index", "Employment Situation"):
+                # The BLS table defines releases. Prevent a conflicting FRED
+                # date in a publisher-covered month from emitting a second alert.
+                coverage = {(day.year, day.month) for day in starts}
+                historical_snapshot = VERIFIED_RELEASES if name == "Employment Situation" else BLS_SNAPSHOTS[name]
+                clashes = [day for day in future if day >= today and day not in starts
+                           and ((day.year, day.month) in coverage or day in historical_snapshot)]
+                if clashes:
+                    report_schedule_warning(f"{name}: ignoring conflicting FRED dates {clashes}; publisher schedule used.")
+                    future = [day for day in future if day not in clashes]
             missing_publisher_days = starts.keys() - set(future)
             future = sorted(set(future) | starts.keys())
             if missing_publisher_days:

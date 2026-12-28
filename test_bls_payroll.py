@@ -71,7 +71,8 @@ class PayrollTest(unittest.TestCase):
             return events, client.get, summary.read_text() if summary.exists() else ""
 
     def test_official_fallback_before_empty_guard(self):
-        events, get, summary = self.run_builder(["2026-12-04"])
+        with patch("bls_payroll.VERIFIED_RELEASES", (date(2027, 1, 8),)):
+            events, get, summary = self.run_builder(["2026-12-04"])
         get.assert_called_once_with(BLS_PAYROLL_URL, timeout=18)
         payroll = [e for e in events if str(e["summary"]) == "NFP + Unemployment"]
         self.assertEqual(len(payroll), 1)
@@ -82,10 +83,29 @@ class PayrollTest(unittest.TestCase):
         self.assertEqual(event["url"], BLS_PAYROLL_URL)
         self.assertIn("live BLS schedule", summary)
 
-    def test_fred_recovery_does_not_duplicate_or_fetch(self):
+    def test_partial_fred_still_fetches_and_deduplicates(self):
         events, get, _ = self.run_builder(["2026-12-04", "2027-01-08"])
-        get.assert_not_called()
-        self.assertEqual(sum(str(e["summary"]) == "NFP + Unemployment" for e in events), 1)
+        get.assert_called_once_with(BLS_PAYROLL_URL, timeout=18)
+        payroll = [e for e in events if str(e["summary"]) == "NFP + Unemployment"]
+        self.assertEqual(len(payroll), 12)
+        self.assertEqual(len({str(e["uid"]) for e in payroll}), 12)
+        self.assertIn("fred-50-2027-04-02@economic-calendar", {str(e["uid"]) for e in payroll})
+
+    def test_live_reference_month_shift_replaces_snapshot(self):
+        events, _, _ = self.run_builder(["2027-01-08"], HTML.replace("Jan. 08, 2027", "Feb. 01, 2027"))
+        payroll = [e for e in events if str(e["summary"]) == "NFP + Unemployment"]
+        uids = {str(e["uid"]) for e in payroll}
+        self.assertEqual(len(payroll), 12)
+        self.assertNotIn("fred-50-2027-01-08@economic-calendar", uids)
+        self.assertIn("fred-50-2027-02-01@economic-calendar", uids)
+        self.assertIn("fred-50-2027-02-05@economic-calendar", uids)
+
+    def test_conflicting_fred_date_is_not_a_second_alert(self):
+        events, _, summary = self.run_builder(["2027-01-07", "2027-01-08"])
+        payroll = [e for e in events if str(e["summary"]) == "NFP + Unemployment"]
+        self.assertEqual(len(payroll), 12)
+        self.assertNotIn("fred-50-2027-01-07@economic-calendar", {str(e["uid"]) for e in payroll})
+        self.assertIn("conflicting FRED dates", summary)
 
     def test_missing_sources_still_prevents_publication(self):
         with patch("bls_payroll.VERIFIED_RELEASES", (date(2026, 12, 4),)):
@@ -95,7 +115,7 @@ class PayrollTest(unittest.TestCase):
     def test_ci_403_uses_only_verified_bls_snapshot(self):
         events, _, summary = self.run_builder(["2026-12-04"], forbidden=True)
         payroll = [e for e in events if str(e["summary"]) == "NFP + Unemployment"]
-        self.assertEqual(len(payroll), 3)
+        self.assertEqual(len(payroll), 12)
         january = payroll[0]
         self.assertEqual(january.decoded("dtstart"), START)
         self.assertEqual(january.walk("VALARM")[0].decoded("trigger").total_seconds(), -1800)
